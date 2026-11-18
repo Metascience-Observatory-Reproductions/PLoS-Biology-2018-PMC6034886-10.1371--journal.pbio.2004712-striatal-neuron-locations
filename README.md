@@ -12,6 +12,10 @@
 Nagy A. J., Takeuchi Y., Berényi A. "Coding of self-motion-induced and self-independent visual motion in the rat dorsomedial striatum." *PLoS Biology* 2018; 16(6): e2004712.
 [doi:10.1371/journal.pbio.2004712](https://doi.org/10.1371/journal.pbio.2004712) · [Europe PMC](https://europepmc.org/article/PMC/PMC6034886).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `pbio.2004712.s001.xlsx` (S1 Data) has one sheet per figure panel. Two matter here, each with four columns (`ML`, `DV` for "All cells", then `ML`, `DV` for the responsive cells):
@@ -189,7 +193,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding statement). "Momentum Grant of the Hungarian Academy of Sciences www.mta.hu. Received by AB. The funder had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript. European Research Council erc.europa.eu (grant number EU-FP7-ERC-2013-Starting grant (No.337075)). Recieved by AB. The funder had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript. National Research, Development and Innovation Office www.nkfih.hu (grant number EFOP-3.6.1-16-2016-00008). Recieved by AB. The funder had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript. Uehara Memorial Fund www.taisho-holdings.co.jp. Recieved by YT. The funder had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
